@@ -7,11 +7,19 @@ from os_computer_use.llm_provider import (
 )
 from os_computer_use.osatlas_provider import OSAtlasProvider
 from os_computer_use.showui_provider import ShowUIProvider
+from os_computer_use.openai_provider import OpenAIGroundingProvider 
 
 # Load environment variables from .env file
 load_dotenv()
 
 # LLM providers use the OpenAI specification and require a base URL:
+
+
+def open_ai_grounding_provider():
+    return OpenAIGroundingProvider(
+        api_key = os.getenv("OPENAI_API_KEY"),
+        model = "gpt-4o",
+    )
 
 
 class LlamaProvider(OpenAIBaseProvider):
