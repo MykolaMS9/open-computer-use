@@ -15,8 +15,10 @@ pillow = "^11.0.0"
 e2b-desktop = "^1.7.2"
 openai = "^1.59.5"
 anthropic = "^0.44.0"
-pyqtwebengine = "^5.15.7"
-pywebview = {extras = ["qt"], version = "^5.4"}
+
+pyqt6 = "^6.5"
+pyqt6-webengine = "^6.5"
+pywebview = "^5.4"
 
 [tool.poetry.scripts]
 start = "main:main"
